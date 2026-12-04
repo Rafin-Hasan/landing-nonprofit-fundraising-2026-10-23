@@ -8,3 +8,12 @@ A single-page landing site (React + Vite + Tailwind CSS) for **Nonprofit Fundrai
 npm install
 npm run dev
 ```
+
+## Features
+
+- **Verified Impact** — Annual reports show exactly where funds go.
+- **Monthly Giving** — Sustain a classroom year-round with recurring gifts.
+- **Volunteer Trips** — Join a build trip and meet the communities we serve.
+- Fully responsive layout from mobile to desktop
+- Keyboard-accessible navigation, visible focus states and reduced-motion support
+- Email signup with inline confirmation
