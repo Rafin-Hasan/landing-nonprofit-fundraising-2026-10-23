@@ -1,5 +1,7 @@
 # Bright Path Foundation
 
+**Live demo:** https://rafin-hasan.github.io/landing-nonprofit-fundraising-2026-10-23/
+
 A single-page landing site (React + Vite + Tailwind CSS) for **Nonprofit Fundraising**.
 
 ## Run locally
